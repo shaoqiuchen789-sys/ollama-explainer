@@ -1,0 +1,182 @@
+#ollama-explain-btn {
+  position: fixed;
+  display: none;
+  align-items: center;
+  gap: 5px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 13px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  cursor: pointer;
+  box-shadow: 0 2px 12px rgba(37,99,235,0.45);
+  z-index: 2147483647;
+  white-space: nowrap;
+  pointer-events: all;
+}
+#ollama-explain-btn:hover { background: #1d4ed8; }
+
+.ollama-inline-block {
+  margin: 14px 0 18px !important;
+  border-left: 4px solid #3b82f6 !important;
+  border-radius: 0 8px 8px 0 !important;
+  background: #f0f7ff !important;
+  overflow: hidden !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  font-size: 14px !important;
+  line-height: 1.6 !important;
+  color: #1e293b !important;
+  box-sizing: border-box !important;
+  animation: ollamaSlideIn 0.18s ease !important;
+}
+@keyframes ollamaSlideIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.ollama-inline-block * { box-sizing: border-box !important; font-family: inherit !important; }
+
+.ollama-header {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  padding: 9px 14px !important;
+  background: #1e293b !important;
+  color: #fff !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+.ollama-header-title { flex: 1 !important; display: flex !important; align-items: center !important; gap: 7px !important; }
+.ollama-badge {
+  font-size: 11px !important;
+  font-weight: 400 !important;
+  background: rgba(255,255,255,0.13) !important;
+  border-radius: 10px !important;
+  padding: 2px 8px !important;
+  color: #94a3b8 !important;
+  max-width: 220px !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+}
+.ollama-close {
+  background: none !important;
+  border: none !important;
+  color: #94a3b8 !important;
+  cursor: pointer !important;
+  font-size: 15px !important;
+  padding: 2px 6px !important;
+  border-radius: 4px !important;
+  line-height: 1 !important;
+  flex-shrink: 0 !important;
+}
+.ollama-close:hover { color: #fff !important; background: rgba(255,255,255,0.12) !important; }
+
+.ollama-quote {
+  padding: 8px 14px !important;
+  font-style: italic !important;
+  font-size: 12px !important;
+  color: #334155 !important;
+  background: #dbeafe !important;
+  border-bottom: 1px solid #bfdbfe !important;
+}
+
+.ollama-messages {
+  padding: 12px 14px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 10px !important;
+}
+
+.ollama-msg {
+  border-radius: 8px !important;
+  padding: 10px 13px !important;
+  font-size: 13px !important;
+  line-height: 1.6 !important;
+}
+.ollama-msg-ai   { background: #eff6ff !important; border: 1px solid #bfdbfe !important; }
+.ollama-msg-user { background: #f0fdf4 !important; border: 1px solid #bbf7d0 !important; align-self: flex-end !important; max-width: 88% !important; }
+.ollama-msg-label {
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+  margin-bottom: 5px !important;
+}
+.ollama-msg-ai   .ollama-msg-label { color: #3b82f6 !important; }
+.ollama-msg-user .ollama-msg-label { color: #16a34a !important; }
+.ollama-msg code {
+  font-family: "SFMono-Regular", Consolas, monospace !important;
+  font-size: 11px !important;
+  background: rgba(0,0,0,0.07) !important;
+  border-radius: 3px !important;
+  padding: 1px 4px !important;
+}
+.ollama-msg pre {
+  background: rgba(0,0,0,0.05) !important;
+  border: 1px solid rgba(0,0,0,0.08) !important;
+  border-radius: 5px !important;
+  padding: 10px !important;
+  margin: 6px 0 !important;
+  overflow-x: auto !important;
+  font-size: 12px !important;
+}
+.ollama-msg pre code { background: none !important; padding: 0 !important; }
+
+.ollama-input-row {
+  display: flex !important;
+  gap: 8px !important;
+  padding: 8px 14px 12px !important;
+  border-top: 1px solid #bfdbfe !important;
+  background: #f8fbff !important;
+  align-items: flex-end !important;
+}
+.ollama-input-row textarea {
+  flex: 1 !important;
+  border: 1px solid #bfdbfe !important;
+  border-radius: 16px !important;
+  padding: 7px 12px !important;
+  font-size: 13px !important;
+  font-family: inherit !important;
+  resize: none !important;
+  outline: none !important;
+  line-height: 1.4 !important;
+  max-height: 100px !important;
+  overflow-y: auto !important;
+  background: #fff !important;
+  color: #1e293b !important;
+}
+.ollama-input-row textarea:focus { border-color: #3b82f6 !important; }
+.ollama-send-btn {
+  background: #3b82f6 !important;
+  color: #fff !important;
+  border: none !important;
+  border-radius: 50% !important;
+  width: 34px !important;
+  height: 34px !important;
+  min-width: 34px !important;
+  cursor: pointer !important;
+  font-size: 14px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-shrink: 0 !important;
+}
+.ollama-send-btn:hover { background: #2563eb !important; }
+.ollama-send-btn:disabled { background: #94a3b8 !important; cursor: not-allowed !important; }
+
+.ollama-dots { display: inline-flex; gap: 4px; align-items: center; padding: 4px 0; }
+.ollama-dots span {
+  width: 7px; height: 7px;
+  background: #3b82f6;
+  border-radius: 50%;
+  animation: ollamaBounce 1s infinite;
+}
+.ollama-dots span:nth-child(2) { animation-delay: 0.15s; }
+.ollama-dots span:nth-child(3) { animation-delay: 0.3s; }
+@keyframes ollamaBounce {
+  0%,80%,100% { transform: scale(0.7); opacity: 0.5; }
+  40%         { transform: scale(1);   opacity: 1; }
+}

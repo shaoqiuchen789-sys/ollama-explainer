@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Ollama Explainer",
+  "version": "1.0",
+  "description": "Select any text on any page and get an AI explanation powered by your local Ollama.",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}
